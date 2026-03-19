@@ -1,0 +1,1 @@
+此处采用了两段python代码，功能分别是从网页中生成sensitive_words文件和将文件的内容转为utf-8格式（和main函数接口一致）
